@@ -2,5 +2,8 @@ git  --version;
 git  status;
 git add .\.gitignore;
 git add .\README.md;
-git cimmit -m ".....";
 git init
+git add .
+git commit -m ".....";
+git push -u origin main
+git push origin main
